@@ -1,1 +1,3 @@
-Welcome to the snow.js wiki!
+# Snow.js Wiki
+
+- [Configuration](Configuration.md)
